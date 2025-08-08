@@ -1,6 +1,6 @@
 # 🐙 ProxiFyre – SOCKS5 Proxifier for Windows
 
-**ProxiFyre** is a high-performance SOCKS5 proxifier for Windows, built on top of the [[Windows Packet Filter](https://www.ntkernel.com/windows-packet-filter/)](https://www.ntkernel.com/windows-packet-filter/) driver.
+**ProxiFyre** is a high-performance SOCKS5 proxifier for Windows, built on top of the [Windows Packet Filter](https://www.ntkernel.com/windows-packet-filter/) driver.
 It extends the original *socksify* demo with:
 
 * **UDP support** in addition to TCP
@@ -73,8 +73,8 @@ All settings are stored in `app-config.json` in the application folder.
 
 ### 1. Pre-installation
 
-* **Install [[Windows Packet Filter](https://www.ntkernel.com/windows-packet-filter/)](https://www.ntkernel.com/windows-packet-filter/)**
-* **Install [[Visual Studio Runtime Libraries](https://aka.ms/vs/17/release/vc_redist.x64.exe)](https://aka.ms/vs/17/release/vc_redist.x64.exe)** (choose x64/x86/ARM64 based on your system)
+* **Install [Windows Packet Filter](https://www.ntkernel.com/windows-packet-filter/)**
+* **Install [Visual Studio Runtime Libraries](https://aka.ms/vs/17/release/vc_redist.x64.exe)** (choose x64/x86/ARM64 based on your system)
 
 ### 2. Installation
 
