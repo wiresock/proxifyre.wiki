@@ -83,10 +83,24 @@ client pass {
 socks pass {
   from: 0.0.0.0/0 to: 0.0.0.0/0
   command: connect udpassociate
+  log: connect disconnect ioop
 }
 socks pass {
   from: ::/0 to: ::/0
   command: connect udpassociate
+  log: connect disconnect ioop
+}
+
+# Log UDP replies from remote hosts back to clients
+socks pass {
+  from: 0.0.0.0/0 to: 0.0.0.0/0
+  command: udpreply
+  log: connect disconnect ioop
+}
+socks pass {
+  from: ::/0 to: ::/0
+  command: udpreply
+  log: connect disconnect ioop
 }
 ```
 
