@@ -145,6 +145,16 @@ socks pass {
   command: connect udpassociate
   udp.portrange: 40000-45000
 }
+
+# Allow UDP replies
+socks pass {
+  from: 0.0.0.0/0 to: 0.0.0.0/0
+  command: udpreply
+}
+socks pass {
+  from: ::/0 to: ::/0
+  command: udpreply
+}
 ```
 
 ⸻
